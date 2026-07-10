@@ -1,0 +1,147 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Personal portfolio for a builder, designer, and problem solver.">
+    <meta property="og:title" content="Your Name - Portfolio">
+    <meta property="og:description" content="Selected work, skills, and contact information.">
+    <meta property="og:type" content="website">
+    <meta property="og:image" content="assets/hero-workspace.png">
+    <title>Your Name - Portfolio</title>
+    <link rel="preload" href="assets/hero-workspace.png" as="image">
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body>
+    <header class="site-header" data-elevated="false">
+      <a class="brand" href="#top" aria-label="Go to home">
+        <span class="brand-mark">YN</span>
+        <span>Your Name</span>
+      </a>
+      <nav class="site-nav" aria-label="Primary navigation">
+        <button class="nav-toggle" type="button" aria-label="Open navigation" aria-expanded="false" aria-controls="menu">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+        <div class="nav-links" id="menu">
+          <a href="#work">Work</a>
+          <a href="#about">About</a>
+          <a href="#skills">Skills</a>
+          <a href="#contact">Contact</a>
+          <button class="theme-toggle" type="button" aria-label="Toggle theme">
+            <span class="theme-icon" aria-hidden="true"></span>
+          </button>
+        </div>
+      </nav>
+    </header>
+
+    <main id="top">
+      <section class="hero" aria-labelledby="hero-title">
+        <img class="hero-image" src="assets/hero-workspace.png" alt="Abstract creative workspace with laptop, notebook, and colorful accents">
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+          <p class="eyebrow">Portfolio</p>
+          <h1 id="hero-title">Your Name</h1>
+          <p class="hero-copy">I build crisp digital experiences, practical systems, and thoughtful products that turn ideas into something people can actually use.</p>
+          <div class="hero-actions" aria-label="Primary actions">
+            <a class="button primary" href="#work">View Work</a>
+            <a class="button secondary" href="mailto:your.email@example.com">Email Me</a>
+          </div>
+        </div>
+      </section>
+
+      <section class="section intro" aria-label="Snapshot">
+        <div>
+          <p class="section-kicker">Currently</p>
+          <h2>Designing, shipping, and learning in public.</h2>
+        </div>
+        <p>Replace this paragraph with a short summary of what you do, who you help, and the kind of work you want more of. Keep it specific, human, and easy to scan.</p>
+      </section>
+
+      <section class="section" id="work" aria-labelledby="work-title">
+        <div class="section-heading">
+          <p class="section-kicker">Selected Work</p>
+          <h2 id="work-title">Projects with a clear point of view.</h2>
+        </div>
+        <div class="project-grid">
+          <article class="project-card">
+            <div class="project-media color-a"></div>
+            <div class="project-body">
+              <p class="project-type">Product Design</p>
+              <h3>Project One</h3>
+              <p>A concise description of the problem, your role, and the result. Mention a metric or outcome if you have one.</p>
+              <a href="#" aria-label="View Project One">View case study</a>
+            </div>
+          </article>
+          <article class="project-card">
+            <div class="project-media color-b"></div>
+            <div class="project-body">
+              <p class="project-type">Web Development</p>
+              <h3>Project Two</h3>
+              <p>A static site, application, research project, or client build. Focus on what changed because the work exists.</p>
+              <a href="#" aria-label="View Project Two">View project</a>
+            </div>
+          </article>
+          <article class="project-card">
+            <div class="project-media color-c"></div>
+            <div class="project-body">
+              <p class="project-type">Strategy</p>
+              <h3>Project Three</h3>
+              <p>A process-heavy project where your thinking mattered. Show the before, the decision, and the result.</p>
+              <a href="#" aria-label="View Project Three">Read more</a>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="section split" id="about" aria-labelledby="about-title">
+        <div class="section-heading">
+          <p class="section-kicker">About</p>
+          <h2 id="about-title">A short bio with enough texture to feel real.</h2>
+        </div>
+        <div class="about-copy">
+          <p>I am a builder who enjoys the full path from messy first idea to polished release. My work sits at the intersection of product sense, systems thinking, and careful execution.</p>
+          <p>Use this space to add your background, location, education, experience, or the kinds of teams you like working with.</p>
+        </div>
+      </section>
+
+      <section class="section" id="skills" aria-labelledby="skills-title">
+        <div class="section-heading">
+          <p class="section-kicker">Capabilities</p>
+          <h2 id="skills-title">What I bring to the table.</h2>
+        </div>
+        <div class="skill-list">
+          <span>Product Thinking</span>
+          <span>Frontend Development</span>
+          <span>UX Research</span>
+          <span>Visual Design</span>
+          <span>Data Storytelling</span>
+          <span>Technical Writing</span>
+          <span>Automation</span>
+          <span>Rapid Prototyping</span>
+        </div>
+      </section>
+
+      <section class="section contact" id="contact" aria-labelledby="contact-title">
+        <div>
+          <p class="section-kicker">Contact</p>
+          <h2 id="contact-title">Let’s build the next useful thing.</h2>
+          <p>Swap in your real email, LinkedIn, GitHub, resume, and any social links you want people to use.</p>
+        </div>
+        <div class="contact-actions">
+          <a class="button primary" href="mailto:your.email@example.com">your.email@example.com</a>
+          <a class="button secondary" href="https://github.com/yourusername">GitHub</a>
+          <a class="button secondary" href="https://www.linkedin.com/in/yourusername">LinkedIn</a>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <p>© <span id="year"></span> Your Name. Built as a static GitHub Pages site.</p>
+      <a href="#top">Back to top</a>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
